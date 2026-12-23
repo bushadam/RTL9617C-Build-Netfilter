@@ -18,3 +18,6 @@
 
 # Modify hostname
 #sed -i 's/OpenWrt/P3TERX-Router/g' package/base-files/files/bin/config_generate
+
+#增加netfilter
+echo "CONFIG_BRIDGE_NETFILTER=y" >> target/linux/rtl9617c/config-6.18
